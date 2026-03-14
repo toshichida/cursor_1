@@ -5,9 +5,18 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  /* デザイン設計書のカラーパレット */
+  --color-beige-light: #F5F0E8;
+  --color-brown-dark: #3D2C29;
+  --color-green-light: #E8F0E8;
+  --color-yellow-pale: #FFF9E6;
+  --color-gray-dark: #2D2D2D;
+  --color-accent-orange: #E85D04;
+  --color-pink-pale: #FDF2F8;
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-sans);
+  --font-sans: var(--font-sans-jp), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -50,12 +59,12 @@
 :root {
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
+  --primary: oklch(0.6 0.18 35); /* オレンジ #E85D04 CTA用 */
+  --primary-foreground: oklch(0.985 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);

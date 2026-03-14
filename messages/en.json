@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "products": "Products",
+    "categories": "Categories",
+    "cart": "Cart",
+    "login": "Login",
+    "register": "Register",
+    "officialStore": "Official Online Store",
+    "searchPlaceholder": "Search by keyword",
+    "news": "News",
+    "home": "Home"
+  },
+  "sort": {
+    "recommended": "Recommended",
+    "priceAsc": "Price: Low to High",
+    "priceDesc": "Price: High to Low"
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "viewProduct": "View Product",
+    "popular": "Popular Products",
+    "allProducts": "All Products",
+    "seasonal": "Seasonal Picks",
+    "newArrivals": "New Arrivals",
+    "categorySearch": "Browse by Category"
+  },
+  "cart": {
+    "checkout": "Proceed to Checkout",
+    "empty": "Your cart is empty",
+    "quantity": "Quantity",
+    "subtotal": "Subtotal",
+    "total": "Total"
+  },
+  "footer": {
+    "company": "Company",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "contact": "Contact",
+    "copyright": "© Copyright"
+  },
+  "checkout": {
+    "shipping": "Shipping Address",
+    "customer": "Customer Information",
+    "confirm": "Order Confirmation",
+    "payment": "Payment",
+    "next": "Next",
+    "back": "Back",
+    "placeOrder": "Place Order",
+    "thanks": "Thank you for your order"
+  },
+  "auth": {
+    "guest": "Continue as Guest",
+    "member": "Login as Member"
+  }
+}

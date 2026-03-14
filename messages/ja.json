@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "products": "商品一覧",
+    "categories": "カテゴリ",
+    "cart": "カート",
+    "login": "ログイン",
+    "register": "新規会員登録",
+    "officialStore": "公式オンラインストア",
+    "searchPlaceholder": "キーワードから探す",
+    "news": "お知らせ",
+    "home": "ホーム"
+  },
+  "sort": {
+    "recommended": "おすすめ順",
+    "priceAsc": "安い順",
+    "priceDesc": "高い順"
+  },
+  "product": {
+    "addToCart": "カートに追加",
+    "buyNow": "今すぐ購入",
+    "viewProduct": "商品を見る",
+    "popular": "人気商品",
+    "allProducts": "商品一覧",
+    "seasonal": "旬のオススメ",
+    "newArrivals": "新着商品",
+    "categorySearch": "カテゴリから探す"
+  },
+  "cart": {
+    "checkout": "決済へ進む",
+    "empty": "カートは空です",
+    "quantity": "数量",
+    "subtotal": "小計",
+    "total": "合計"
+  },
+  "footer": {
+    "company": "会社概要",
+    "terms": "特定商取引法",
+    "privacy": "プライバシーポリシー",
+    "contact": "お問い合わせ",
+    "copyright": "© Copyright"
+  },
+  "checkout": {
+    "shipping": "配送先",
+    "customer": "注文者情報",
+    "confirm": "注文確認",
+    "payment": "支払い",
+    "next": "次へ",
+    "back": "戻る",
+    "placeOrder": "注文を確定する",
+    "thanks": "ご注文ありがとうございます"
+  },
+  "auth": {
+    "guest": "ゲストで購入",
+    "member": "会員で購入"
+  }
+}
